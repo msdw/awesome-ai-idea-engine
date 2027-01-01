@@ -4136,3 +4136,101 @@ ideas:
       source: hacker_news
       discovered_at: '2026-08-22T07:35:00'
       curated: true
+
+  - id: candidate_zeloc-studio_zeloc-im-studio
+    title: Zeloc-IM-Studio — 开源通用仪器控制与自动化测试平台，支持万用表、电源、示波器、信号源、多仪器工作台、可视化工作流、AI 接入与插件扩展。Open-source
+      instrumen
+    summary: 开源通用仪器控制与自动化测试平台，支持万用表、电源、示波器、信号源、多仪器工作台、可视化工作流、AI 接入与插件扩展。Open-source
+      instrument control and test automation platform.
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository description
+    ai_solution:
+    - See repository description
+    ai_patterns:
+    - generation
+    possible_business_models:
+    - subscription_saas
+    technical_stack:
+    - openai_api
+    - python
+    validation_methods:
+    - forum_research
+    validation_steps:
+    - Review repository README and issues
+    difficulty: medium
+    time_to_mvp: unknown
+    risk_level: medium
+    scoring:
+      pain_intensity: 5
+      willingness_to_pay: 5
+      ai_fit: 7
+      buildability: 6
+      market_signal: 1
+      differentiation_potential: 5
+      monetization_potential: 5
+      compliance_risk: 3
+    tags:
+    - ai-agents
+    - electronics
+    - instrument-control
+    - ivi
+    - mcp
+    source: https://github.com/Zeloc-Studio/Zeloc-IM-Studio
+    status: candidate
+    _meta:
+      source: github
+      stars: 127
+      query: ai tool OR ai saas OR ai automation language:typescript stars:>30
+      discovered_at: '2027-01-01T15:41:19.955496'
+  - id: candidate_7shdcd77cb-ship-it_awesome-free-ai-apis
+    title: 'awesome-free-ai-apis — 3,992+ live truth-audited free AI, Photo/Video Gen,
+      Parsing/SERP, AI Coworkers, '
+    summary: 3,992+ live truth-audited free AI, Photo/Video Gen, Parsing/SERP, AI Coworkers,
+      Sandboxes, Dev Tools & Grants across 9 departments with daily auto-validator —
+      by @AlStack
+    category: ai_saas
+    target_users:
+    - developer
+    pain_points:
+    - See repository description
+    ai_solution:
+    - See repository description
+    ai_patterns:
+    - generation
+    possible_business_models:
+    - subscription_saas
+    technical_stack:
+    - openai_api
+    - python
+    validation_methods:
+    - forum_research
+    validation_steps:
+    - Review repository README and issues
+    difficulty: medium
+    time_to_mvp: unknown
+    risk_level: medium
+    scoring:
+      pain_intensity: 5
+      willingness_to_pay: 5
+      ai_fit: 7
+      buildability: 6
+      market_signal: 3
+      differentiation_potential: 5
+      monetization_potential: 5
+      compliance_risk: 3
+    tags:
+    - ai-agents
+    - awesome
+    - awesome-list
+    - claude-code
+    - developer-tools
+    source: https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis
+    status: candidate
+    _meta:
+      source: github
+      stars: 361
+      query: awesome llm OR awesome ai agents OR awesome ai tools
+      discovered_at: '2027-01-01T15:41:21.448600'
